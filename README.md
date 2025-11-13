@@ -1,4 +1,4 @@
-# 🔍 STF Busca Jurídica - Híbrida
+# STF Busca Jurídica - Híbrida
 
 Sistema de busca híbrida para decisões do Supremo Tribunal Federal (STF) utilizando:
 - **Dense embeddings** (OpenAI text-embedding-3-small)
@@ -9,7 +9,7 @@ Sistema de busca híbrida para decisões do Supremo Tribunal Federal (STF) utili
 
 ---
 
-## 🚀 Stack Tecnológico
+## Stack Tecnológico
 
 - **Backend**: FastAPI + FastEmbed + Qdrant
 - **Frontend**: Next.js 14 (static export)
@@ -19,7 +19,7 @@ Sistema de busca híbrida para decisões do Supremo Tribunal Federal (STF) utili
 
 ---
 
-## 📦 Deploy
+## Deploy
 
 Este projeto está configurado para deploy no **Render.com** (free tier).
 
@@ -29,11 +29,11 @@ Este projeto está configurado para deploy no **Render.com** (free tier).
 1. Fork este repositório
 2. Conectar ao Render
 3. Configurar variáveis de ambiente
-4. Deploy automático!
+4. Deploy automático
 
 ---
 
-## 🔧 Desenvolvimento Local
+## Desenvolvimento Local
 
 ### **Pré-requisitos:**
 - Python 3.11+
@@ -69,7 +69,7 @@ Acesse: http://localhost:8000
 
 ---
 
-## 🎯 Pipeline de Busca
+## Pipeline de Busca
 
 ```
 Query do usuário
@@ -90,7 +90,7 @@ Resultados finais
 
 ---
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 stf-busca-juridica/
@@ -108,7 +108,7 @@ stf-busca-juridica/
 
 ---
 
-## ⚙️ Variáveis de Ambiente
+## Variáveis de Ambiente
 
 ```bash
 QDRANT_URL=https://seu-cluster.cloud.qdrant.io
@@ -120,7 +120,7 @@ PORT=8000
 
 ---
 
-## 📈 Performance
+## Performance
 
 | Métrica | Valor |
 |---------|-------|
@@ -130,17 +130,3 @@ PORT=8000
 | **Documentos** | 187,788 |
 
 ---
-
-## 📄 Licença
-
-MIT License
-
----
-
-## 🤝 Contribuindo
-
-Pull requests são bem-vindos!
-
----
-
-**Desenvolvido com Claude Code**
