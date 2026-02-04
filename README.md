@@ -7,6 +7,7 @@ Sistema de busca híbrida para decisões do Supremo Tribunal Federal (STF) utili
 
 187,788 documentos jurídicos indexados com busca semântica avançada.
 
+OBS: ESSE PROJETO NÃO LIDA COM A PARTE DA COLETA DESSES DADOS.
 ---
 
 ## Stack Tecnológico
